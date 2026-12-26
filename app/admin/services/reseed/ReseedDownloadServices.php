@@ -12,6 +12,7 @@ use app\model\Reseed;
 use app\model\Site;
 use Error;
 use Exception;
+use InvalidArgumentException;
 use Iyuu\BittorrentClient\ClientEnums;
 use Iyuu\BittorrentClient\Clients;
 use Iyuu\BittorrentClient\Contracts\Torrent as TorrentContract;
